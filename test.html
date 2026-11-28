@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профессии будущего | Тест профориентации</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Профессии будущего</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="napravleniya.html">Направления</a></li>
+                        <li class="nav-item"><a class="nav-link" href="navyky.html">Навыки и зарплаты</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="test.html">Тест профориентации</a></li>
+                        <li class="nav-item"><a class="nav-link" href="uchebnye_zavedeniya.html">Учебные заведения</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card kartochka-katalog p-4">
+                    <h1 class="mb-4 text-center">Тест профориентации</h1>
+                    <p class="text-muted text-center mb-4">Ответьте на вопросы, чтобы узнать, какая сфера подходит вам лучше всего.</p>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">1. Что вам ближе по духу?</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="vopros1" id="v1_1" checked>
+                                <label class="form-check-label" for="v1_1">Создавать технологии и писать код</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="vopros1" id="v1_2">
+                                <label class="form-check-label" for="v1_2">Изучать живую природу в цифровом формате</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="vopros1" id="v1_3">
+                                <label class="form-check-label" for="v1_3">Проектировать виртуальные миры и дизайн</label>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">2. Ваш любимый школьный предмет:</label>
+                            <select class="form-select">
+                                <option>Информатика и математика</option>
+                                <option>Физика</option>
+                                <option>Искусство</option>
+                                <option>Иностранные языки</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Ваш Email для отправки результатов:</label>
+                            <input type="email" class="form-control" placeholder="name@gmail.com" required>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100 py-2 mt-3" data-bs-toggle="modal" data-bs-target="#oknoRezultata">
+                            Узнать результат
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div class="modal fade" id="oknoRezultata" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Результат профориентации</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Поздравляем! Вам отлично подходят направления в сфере **Информационных технологий и Искусственного Интеллекта**. Подробный отчет отправлен на ваш Email!
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="podval-saita text-center">
+        <div class="container">
+            <p class="mb-0">Каталог профессий будущего.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профессии будущего | Навыки и зарплаты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Профессии будущего</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="napravleniya.html">Направления</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="navyky.html">Навыки и зарплаты</a></li>
+                        <li class="nav-item"><a class="nav-link" href="test.html">Тест профориентации</a></li>
+                        <li class="nav-item"><a class="nav-link" href="uchebnye_zavedeniya.html">Учебные заведения</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container my-5">
+        <h1 class="mb-4">Навыки и аналитика зарплат</h1>
+        <p class="lead mb-4">Какие компетенции ценятся работодателями и на какой доход можно рассчитывать.</p>
+        <div class="table-responsive mb-5">
+            <table class="table table-striped table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Специальность</th>
+                        <th>Ключевой навык</th>
+                        <th>Средняя з/п</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Архитектор метаверсов</td>
+                        <td>3D-моделирование, UX VR/AR</td>
+                        <td>от $3000</td>
+                    </tr>
+                    <tr>
+                        <td>Специалист по этике ИИ</td>
+                        <td>Философия, анализ данных, юриспруденция</td>
+                        <td>от $3500</td>
+                    </tr>
+                    <tr>
+                        <td>Биоэтик / Генный инженер</td>
+                        <td>Биология, CRISPR-технологии</td>
+                        <td>от $4000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <h2 class="mb-3">Часто задаваемые вопросы</h2>
+        <div class="accordion" id="navykyAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                        Какие универсальные навыки будут главными?
+                    </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#navykyAccordion">
+                    <div class="accordion-body">
+                        Гибкость мышления, способность к непрерывному обучению, эмоциональный интеллект и мультидисциплинарность.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                        Обязательно ли знать программирование?
+                    </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#navykyAccordion">
+                    <div class="accordion-body">
+                        Базовое понимание логики алгоритмов и работы с данными потребуется практически в любой сфере будущего, даже гуманитарной.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="podval-saita text-center">
+        <div class="container">
+            <p class="mb-0">Каталог профессий будущего.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
